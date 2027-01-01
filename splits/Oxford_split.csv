@@ -1,0 +1,9 @@
+﻿dataset,domain,cell_index,cell_id,split
+Oxford,target,0,Oxford-0,train
+Oxford,target,1,Oxford-1,validation
+Oxford,target,2,Oxford-2,test
+Oxford,target,3,Oxford-3,train
+Oxford,target,4,Oxford-4,validation
+Oxford,target,5,Oxford-5,test
+Oxford,target,6,Oxford-6,train
+Oxford,target,7,Oxford-7,validation
